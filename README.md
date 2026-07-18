@@ -10,14 +10,14 @@ Research-focused deliverable exploring two contrasting user types for a fitness 
 - **Persona B — Baltasar Ebonga**: A government secretary with time to spare but no structured plan or consistency.
 - **Empathy Maps**: Sees / Thinks / Feels / Does mapped for both personas, uncovering the emotional and behavioral reality behind each user's goals.
 
-📄 [View Project 1](./project-1-empathy-map)
+📄 [View Project 1]((https://github.com/saanuquadir-designer/decodelabs_tasks/blob/main/Project%20A.pdf))
 
 ## Project 2: Low-Fidelity Wireframe
 Homepage wireframe for an e-commerce store, focused purely on user flow and information hierarchy — no color or imagery, per brief requirements.
 
 Sections included: header/nav, hero, benefits row, featured products, product grid, customer reviews, newsletter signup, footer.
 
-📄 [View Project 2](./project-2-wireframe)
+📄 [View Project 2]((https://github.com/saanuquadir-designer/decodelabs_tasks/blob/main/Project%20B.pdf))
 
 ## Tools Used
 Figma, Canva
